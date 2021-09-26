@@ -695,7 +695,7 @@ Below lies a reference table for type size in bits macros and type limit values 
 <table>
   <body>
     <tr>
-      <td style="text-align:center">offset&rightarrow;<br>&downarrow;data model</td>
+      <td style="text-align:center">offset &rightarrow;<br>&downarrow; data model</td>
       <td style="text-align:center">0</td>
       <td style="text-align:center">1</td>
       <td style="text-align:center">16</td>
@@ -718,7 +718,7 @@ Below lies a reference table for type size in bits macros and type limit values 
 <table>
   <body>
     <tr>
-      <td style="text-align:center">offset&rightarrow;<br>&downarrow;data model</td>
+      <td style="text-align:center">offset &rightarrow;<br> &downarrow;data model</td>
       <td style="text-align:center">0</td>
       <td style="text-align:center">1</td>
       <td style="text-align:center">32</td>
